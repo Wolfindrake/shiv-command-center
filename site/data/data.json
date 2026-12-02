@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:05:40.429Z",
+  "generatedAt": "2026-12-02T02:32:48.807Z",
   "windowDays": 22,
   "ieFeedConfigured": false,
   "taskRows": [],
@@ -26,17 +26,6 @@
     }
   ],
   "scheduleFeed": [
-    {
-      "id": "primary:M&A Lab: Final Presentations:2026-12-01T17:00:00.000Z",
-      "date": "2026-12-01",
-      "time": "18:00",
-      "title": "M&A Lab: Final Presentations",
-      "location": "Maria de Molina, 13, Aula Magna, Madrid",
-      "type": "event",
-      "sortKey": 1796144400000,
-      "start": "2026-12-01T17:00:00.000Z",
-      "end": "2026-12-01T20:00:00.000Z"
-    },
     {
       "id": "primary:Work: Process Analytics 2nd Deliverable (Operations Mgmt):2026-12-05T10:30:00.000Z",
       "date": "2026-12-05",
