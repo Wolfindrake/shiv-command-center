@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:48:16.384Z",
+  "generatedAt": "2026-12-05T20:30:45.261Z",
   "windowDays": 22,
   "ieFeedConfigured": false,
   "taskRows": [],
@@ -26,17 +26,6 @@
     }
   ],
   "scheduleFeed": [
-    {
-      "id": "primary:Work: Process Analytics 2nd Deliverable (Operations Mgmt):2026-12-05T10:30:00.000Z",
-      "date": "2026-12-05",
-      "time": "11:30",
-      "title": "Work: Process Analytics 2nd Deliverable (Operations Mgmt)",
-      "location": "",
-      "type": "event",
-      "sortKey": 1796466600000,
-      "start": "2026-12-05T10:30:00.000Z",
-      "end": "2026-12-05T12:00:00.000Z"
-    },
     {
       "id": "primary:DUE: Operations Mgmt, Process Analytics 2nd Deliverable:2026-12-07T00:00:00.000Z",
       "date": "2026-12-07",
