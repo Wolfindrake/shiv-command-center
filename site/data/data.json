@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:46:25.321Z",
+  "generatedAt": "2026-12-11T15:08:28.190Z",
   "windowDays": 22,
   "ieFeedConfigured": false,
   "taskRows": [],
@@ -26,17 +26,6 @@
     }
   ],
   "scheduleFeed": [
-    {
-      "id": "primary:Work: Project Management Simulation (Operations Mgmt):2026-12-11T15:00:00.000Z",
-      "date": "2026-12-11",
-      "time": "16:00",
-      "title": "Work: Project Management Simulation (Operations Mgmt)",
-      "location": "",
-      "type": "event",
-      "sortKey": 1797001200000,
-      "start": "2026-12-11T15:00:00.000Z",
-      "end": "2026-12-11T16:30:00.000Z"
-    },
     {
       "id": "primary:DUE: Operations Mgmt, Project Management Simulation:2026-12-13T00:00:00.000Z",
       "date": "2026-12-13",
