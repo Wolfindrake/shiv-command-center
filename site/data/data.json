@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:36:07.159Z",
+  "generatedAt": "2026-12-13T04:27:57.453Z",
   "windowDays": 22,
   "ieFeedConfigured": false,
   "taskRows": [],
@@ -26,17 +26,6 @@
     }
   ],
   "scheduleFeed": [
-    {
-      "id": "primary:DUE: Operations Mgmt, Project Management Simulation:2026-12-13T00:00:00.000Z",
-      "date": "2026-12-13",
-      "time": "All day",
-      "title": "DUE: Operations Mgmt, Project Management Simulation",
-      "location": "",
-      "type": "event",
-      "sortKey": 1797120000000,
-      "start": "2026-12-13T00:00:00.000Z",
-      "end": "2026-12-14T00:00:00.000Z"
-    },
     {
       "id": "primary:PDAL_Post + Group PM Simulation:2026-12-13T19:45:00.000Z",
       "date": "2026-12-13",
