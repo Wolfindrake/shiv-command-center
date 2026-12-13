@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T04:27:57.453Z",
+  "generatedAt": "2026-12-13T21:39:11.613Z",
   "windowDays": 22,
   "ieFeedConfigured": false,
   "taskRows": [],
@@ -25,18 +25,6 @@
       "count": 0
     }
   ],
-  "scheduleFeed": [
-    {
-      "id": "primary:PDAL_Post + Group PM Simulation:2026-12-13T19:45:00.000Z",
-      "date": "2026-12-13",
-      "time": "20:45",
-      "title": "PDAL_Post + Group PM Simulation",
-      "location": "",
-      "type": "event",
-      "sortKey": 1797191100000,
-      "start": "2026-12-13T19:45:00.000Z",
-      "end": "2026-12-13T20:45:00.000Z"
-    }
-  ],
+  "scheduleFeed": [],
   "realDeadlines": []
 }
