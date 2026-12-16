@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:34:56.742Z",
+  "generatedAt": "2026-12-16T21:04:55.050Z",
   "windowDays": 22,
   "ieFeedConfigured": false,
   "taskRows": [],
@@ -25,6 +25,18 @@
       "count": 0
     }
   ],
-  "scheduleFeed": [],
+  "scheduleFeed": [
+    {
+      "id": "primary:Leadership meeting with Izaskun:2027-01-07T17:00:00.000Z",
+      "date": "2027-01-07",
+      "time": "18:00",
+      "title": "Leadership meeting with Izaskun",
+      "location": "",
+      "type": "event",
+      "sortKey": 1799341200000,
+      "start": "2027-01-07T17:00:00.000Z",
+      "end": "2027-01-07T18:00:00.000Z"
+    }
+  ],
   "realDeadlines": []
 }
