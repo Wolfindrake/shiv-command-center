@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:02:40.394Z",
+  "generatedAt": "2026-12-20T12:18:49.933Z",
   "windowDays": 22,
   "ieFeedConfigured": false,
   "taskRows": [],
@@ -26,17 +26,6 @@
     }
   ],
   "scheduleFeed": [
-    {
-      "id": "primary:Flight to Amsterdam (UX 1091):2026-12-20T06:00:00.000Z",
-      "date": "2026-12-20",
-      "time": "07:00",
-      "title": "Flight to Amsterdam (UX 1091)",
-      "location": "Madrid MAD",
-      "type": "event",
-      "sortKey": 1797746400000,
-      "start": "2026-12-20T06:00:00.000Z",
-      "end": "2026-12-20T08:40:00.000Z"
-    },
     {
       "id": "primary:Flight to Abu Dhabi (EY 44):2026-12-26T08:40:00.000Z",
       "date": "2026-12-26",
