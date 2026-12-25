@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:56:28.826Z",
+  "generatedAt": "2026-12-25T06:01:31.816Z",
   "windowDays": 22,
   "ieFeedConfigured": false,
   "taskRows": [],
@@ -38,10 +38,10 @@
       "end": "2026-12-26T15:25:00.000Z"
     },
     {
-      "id": "primary:Flight to Delhi (EY 218):2026-12-26T18:10:00.000Z",
+      "id": "primary:Flight to New Delhi (EY 218):2026-12-26T18:10:00.000Z",
       "date": "2026-12-26",
       "time": "19:10",
-      "title": "Flight to Delhi (EY 218)",
+      "title": "Flight to New Delhi (EY 218)",
       "location": "Abu Dhabi AUH",
       "type": "event",
       "sortKey": 1798308600000,
