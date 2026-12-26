@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:54:41.195Z",
+  "generatedAt": "2026-12-26T13:05:29.854Z",
   "windowDays": 22,
   "ieFeedConfigured": false,
   "taskRows": [],
@@ -26,17 +26,6 @@
     }
   ],
   "scheduleFeed": [
-    {
-      "id": "primary:Flight to Abu Dhabi (EY 44):2026-12-26T08:40:00.000Z",
-      "date": "2026-12-26",
-      "time": "09:40",
-      "title": "Flight to Abu Dhabi (EY 44)",
-      "location": "Amsterdam AMS",
-      "type": "event",
-      "sortKey": 1798274400000,
-      "start": "2026-12-26T08:40:00.000Z",
-      "end": "2026-12-26T15:25:00.000Z"
-    },
     {
       "id": "primary:Flight to New Delhi (EY 218):2026-12-26T18:10:00.000Z",
       "date": "2026-12-26",
